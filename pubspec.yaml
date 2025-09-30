@@ -1,0 +1,31 @@
+name: emilio04
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  # Alterado para um intervalo mais seguro e compatível
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  cupertino_icons: ^1.0.8
+  # A versão do provider que seu app precisa para rodar
+  provider: ^6.1.2 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # REMOVIDO: provider não deve estar aqui
+  
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # assets:
+  #   - images/a_dot_burr.jpeg
